@@ -76,17 +76,17 @@
 
    In /var/www creare il **symbolic link** alla directory public dell'applicazione rails:
 
-   cd /var/www
-   ln -s /home/alice/alice/public/ alice
+    cd /var/www
+    ln -s /home/alice/alice/public/ alice
 
    vim /etc/apache2/sites-enabled/000-default
 
 
-   LoadModule passenger_module /home/alice/.rvm/gems/ruby-2.0.0-p247/gems/passenger-4.0.13/buildout/apache2/mod_passenger.so
-   PassengerRoot /home/alice/.rvm/gems/ruby-2.0.0-p247/gems/passenger-4.0.13
-   PassengerDefaultRuby /home/alice/.rvm/wrappers/ruby-2.0.0-p247/ruby
-
-   <VirtualHost *:80>
+    LoadModule passenger_module /home/alice/.rvm/gems/ruby-2.0.0-p247/gems/passenger-4.0.13/buildout/apache2/mod_passenger.so
+    PassengerRoot /home/alice/.rvm/gems/ruby-2.0.0-p247/gems/passenger-4.0.13
+    PassengerDefaultRuby /home/alice/.rvm/wrappers/ruby-2.0.0-p247/ruby
+    
+    <VirtualHost *:80>
         ServerName  alice.xxxxx.it
         ServerAdmin user@xxxxx.it
 
@@ -117,7 +117,7 @@
         LogLevel warn
 
         CustomLog ${APACHE_LOG_DIR}/access.log combined
-   </VirtualHost>
+    </VirtualHost>
 
 
 10) Riavviare **apache2**
