@@ -69,8 +69,8 @@
 
 9) **Apache + Passenger**
 
-   gem install passenger
-   sudo passenger-install-apache2-module
+    gem install passenger
+    sudo passenger-install-apache2-module
 
    login con user root
 
