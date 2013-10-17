@@ -2,9 +2,10 @@
 
 1) **Alice**
 
-    login con user = alice
+   Login con user = alice
 
-    salvataggio attuale:
+   Salvataggio attuale:
+
     tar czvf alice.`date +%d%m%Y`.tgz alice/
 
     rm -rf alice
@@ -19,8 +20,8 @@
 
 2) **Apache + Passenger**
 
-    login con user = root
+   Login con user = root
    
-    riavviare apache2:
+   Riavviare apache2:
    
     apache2ctl restart
