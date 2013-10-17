@@ -4,7 +4,7 @@
 
    Login con user = alice
 
-   Salvataggio attuale:
+   Salvataggio versione attuale e aggiornamento:
 
     tar czvf alice.`date +%d%m%Y`.tgz alice/
 
