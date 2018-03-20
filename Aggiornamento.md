@@ -9,6 +9,7 @@
     tar czvf alice.`date +%Y%m%d`.tgz alice/
 
     rm -rf alice
+
     git clone https://github.com/pachiara/alice.git
 
     cd alice
