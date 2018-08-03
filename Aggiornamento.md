@@ -6,7 +6,8 @@
 
    Salvataggio versione attuale e aggiornamento:
 
-    tar czvf alice.&#96;date +%Y%m%d&#96;.tgz alice/ --exclude alice/tmp/*
+    tar czvf alice.&#96;date +%Y%m%d&#96;.tgz alice/ --exclude alice/tmp/* --exclude alice/public/system/detections/xmls/*
+
 
     rm -rf alice
 
