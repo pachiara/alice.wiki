@@ -59,32 +59,32 @@
 
 8) **Alice**
 
-    git clone https://github.com/pachiara/alice.git
-    cd alice
-    bundle install
-    bundle exec rake db:setup RAILS_ENV=production
-    bundle exec rake tmp:clear
-    bundle exec rake assets:clean
+    git clone https://github.com/pachiara/alice.git  
+    cd alice  
+    bundle install  
+    bundle exec rake db:setup RAILS_ENV=production  
+    bundle exec rake tmp:clear  
+    bundle exec rake assets:clean  
     bundle exec rake assets:precompile RAILS_RELATIVE_URL_ROOT=/alice
 
 9) **Apache + Passenger**
 
-    gem install passenger
+    gem install passenger  
     sudo passenger-install-apache2-module
 
    login con user root
 
    In /var/www creare il **symbolic link** alla directory public dell'applicazione rails:
 
-    cd /var/www
+    cd /var/www  
     ln -s /home/alice/alice/public/ alice
 
    vim /etc/apache2/sites-enabled/000-default
 
 
-    LoadModule passenger_module /home/alice/.rvm/gems/ruby-2.0.0-p247/gems/passenger-4.0.13/buildout/apache2/mod_passenger.so
-    PassengerRoot /home/alice/.rvm/gems/ruby-2.0.0-p247/gems/passenger-4.0.13
-    PassengerDefaultRuby /home/alice/.rvm/wrappers/ruby-2.0.0-p247/ruby
+    LoadModule passenger_module /home/alice/.rvm/gems/ruby-2.0.0-p247/gems/passenger-4.0.13/buildout/apache2/mod_passenger.so  
+    PassengerRoot /home/alice/.rvm/gems/ruby-2.0.0-p247/gems/passenger-4.0.13  
+    PassengerDefaultRuby /home/alice/.rvm/wrappers/ruby-2.0.0-p247/ruby  
     
     <VirtualHost *:80>
         ServerName  alice.xxxxx.it
