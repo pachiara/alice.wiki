@@ -4,16 +4,16 @@
 
 1) Installare alcuni **prerequisiti** da user root:
 
-    apt-get install apache2
-    apt-get install openssl
-    apt-get install vim
-    apt-get install curl
-    apt-get install mysql-server
-    apt-get install mysql-client
-    apt-get install libmysqlclient-dev
-    apt-get install graphviz
-    apt-get install libcurl4-openssl-dev
-    apt-get install apache2-threaded-dev
+    apt-get install apache2  
+    apt-get install openssl  
+    apt-get install vim  
+    apt-get install curl  
+    apt-get install mysql-server  
+    apt-get install mysql-client  
+    apt-get install libmysqlclient-dev  
+    apt-get install graphviz  
+    apt-get install libcurl4-openssl-dev  
+    apt-get install apache2-threaded-dev  
 
 2) Creare l'utente per l'applicazione rails:
     
