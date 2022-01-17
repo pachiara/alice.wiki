@@ -81,7 +81,6 @@
 
    vim /etc/apache2/sites-enabled/000-default
 
-`
     LoadModule passenger_module /home/alice/.rvm/gems/ruby-2.0.0-p247/gems/passenger-4.0.13/buildout/apache2/mod_passenger.so  
     PassengerRoot /home/alice/.rvm/gems/ruby-2.0.0-p247/gems/passenger-4.0.13  
     PassengerDefaultRuby /home/alice/.rvm/wrappers/ruby-2.0.0-p247/ruby  
@@ -118,7 +117,7 @@
 
         CustomLog ${APACHE_LOG_DIR}/access.log combined
     </VirtualHost>
-`
+
 
 10) Riavviare **apache2**
 
